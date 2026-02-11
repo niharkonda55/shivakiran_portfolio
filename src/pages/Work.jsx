@@ -1,11 +1,10 @@
-import { motion } from 'framer-motion'
-import { FileText, Award, Lightbulb, BookOpen, PenTool } from 'lucide-react'
-import Reveal from '../components/Reveal'
+import { motion } from "framer-motion";
+import { FileText, Award, Lightbulb, BookOpen, PenTool } from "lucide-react";
+import Reveal from "../components/Reveal";
 
 const Work = () => {
   return (
     <div className="space-y-12">
-
       {/* Header */}
       <Reveal className="space-y-3">
         <p className="text-sm uppercase tracking-[0.25em] text-ink/60">Work</p>
@@ -13,8 +12,9 @@ const Work = () => {
           Research contributions, patents, and impact
         </h1>
         <p className="text-ink/70 max-w-3xl">
-          A selection of patents, publications, research initiatives, and recognitions
-          across biotechnology, public health, and innovation ecosystems.
+          A selection of patents, publications, research initiatives, and
+          recognitions across biotechnology, public health, and innovation
+          ecosystems.
         </p>
       </Reveal>
 
@@ -28,12 +28,12 @@ const Work = () => {
         </div>
         <div className="grid md:grid-cols-2 gap-4">
           {[
-            'Paper-Based Method for Identifying Bacterial Endospores (India Patent Grant: 333961)',
-            'Monoclonal Antibody for Bacillus Anthracis (India Patent Grant: 305081)',
-            'Therapeutic monoclonal antibody against Bacillus anthracis (Application)',
-            'Chimeric vaccine PA-BclA for Bacillus anthracis (Application)',
-            'Aptamer-IgY hybrid detection system for SEB (Application)',
-            'Universal method for PCR fragment integration (Application)',
+            "Paper-Based Method for Identifying Bacterial Endospores and Applications (India Patent Grant: 333961)",
+            "A Monoclonal Antibody Specific for Rea1-C of Bacillus Anthracis and a Process for Preparation  (India Patent Grant: 305081)",
+            "Monoclonal antibody as a therapeutic molecule against Bacillus anthracis (India Patent Application: 373088)",
+            "Development of candidate chimeric vaccine PA-BclA of Bacillus anthracis (India Patent Application: 201611026385)",
+            "Process of the development of an aptamer-IgY hybrid system for the specific detection of Staphylococcal Enterotoxin B (SEB) (India Patent Application: 355278)",
+            "A Simple and Universal Method for Integration of PCR Fragments into Adjacent or Overlapping Restriction Sites (India Patent Application: 402655)",
           ].map((patent, idx) => (
             <motion.div
               key={idx}
@@ -52,15 +52,17 @@ const Work = () => {
           <div className="p-2 rounded-lg bg-teal/10 text-ink">
             <FileText size={24} />
           </div>
-          <h2 className="text-2xl font-heading text-ink">Selected Publications</h2>
+          <h2 className="text-2xl font-heading text-ink">
+            Selected Publications
+          </h2>
         </div>
         <div className="space-y-3">
           {[
-            '2024 — Recombinant OmpA cross-reactivity study, Journal of Pure and Applied Microbiology',
-            '2020 — Neutralizing monoclonal antibody against Salmonella, Applied Microbiology & Biotechnology',
-            '2019 — Bivalent protein protection against B. anthracis, Frontiers in Immunology',
-            '2018 — IgY silica immunoassay platform, RSC Advances',
-            '2016 — Paper-based detection of bacterial spores, Applied Microbiology & Biotechnology',
+            "2024 — Recombinant OmpA cross-reactivity study, Journal of Pure and Applied Microbiology",
+            "2020 — Neutralizing monoclonal antibody against Salmonella, Applied Microbiology & Biotechnology",
+            "2019 — Bivalent protein protection against B. anthracis, Frontiers in Immunology",
+            "2018 — IgY silica immunoassay platform, RSC Advances",
+            "2016 — Paper-based detection of bacterial spores, Applied Microbiology & Biotechnology",
           ].map((pub, idx) => (
             <div
               key={idx}
@@ -80,16 +82,43 @@ const Work = () => {
           </div>
           <h2 className="text-2xl font-heading text-ink">Projects</h2>
         </div>
-        <div className="glass p-6 rounded-2xl border border-ink/5">
-          <p className="text-ink/80 leading-relaxed">
-            Vaccine development research for enterobacteriaceae pathogens, waste-to-energy biogas
-            systems, energy security initiatives, and affordable protein production for nutrition.
-          </p>
+
+        <div className="grid md:grid-cols-2 gap-4">
+          {[
+            {
+              title: "Vaccine Development Research",
+              text: "Construction and studies on vaccine potential of chimeric protein molecules comprising immunodominant regions of outer membrane proteins of Enterobacteriaceae for application as broad-spectrum vaccine against Salmonella, Shigella, E. coli and Proteus sp.",
+            },
+            {
+              title: "Waste-to-Energy Biogas Systems",
+              text: "An innovative project aiming to fuse the waste water treatment and generation of biogas by phytoremediation.",
+            },
+            {
+              title: "Energy Security Initiatives",
+              text: "",
+            },
+            {
+              title: "Affordable Protein Production",
+              text: "",
+            },
+          ].map((project, idx) => (
+            <div
+              key={idx}
+              className="glass p-5 rounded-2xl border border-ink/5 hover:shadow-md transition"
+            >
+              <h3 className="text-lg font-semibold text-ink mb-2">
+                {project.title}
+              </h3>
+              <p className="text-ink/70 text-sm leading-relaxed">
+                {project.text}
+              </p>
+            </div>
+          ))}
         </div>
       </Reveal>
 
       {/* AWARDS */}
-      <Reveal className="space-y-6">
+      {/* <Reveal className="space-y-6">
         <div className="flex items-center gap-3">
           <div className="p-2 rounded-lg bg-teal/10 text-ink">
             <Award size={24} />
@@ -112,10 +141,10 @@ const Work = () => {
             </div>
           ))}
         </div>
-      </Reveal>
+      </Reveal> */}
 
       {/* BLOG */}
-      <Reveal className="space-y-6">
+      {/* <Reveal className="space-y-6">
         <div className="flex items-center gap-3">
           <div className="p-2 rounded-lg bg-teal/10 text-ink">
             <PenTool size={24} />
@@ -136,10 +165,9 @@ const Work = () => {
             View Articles
           </a>
         </div>
-      </Reveal>
-
+      </Reveal> */}
     </div>
-  )
-}
+  );
+};
 
-export default Work
+export default Work;

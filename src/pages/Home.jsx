@@ -3,32 +3,32 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Compass, Sparkles, BookOpen, FlaskConical } from 'lucide-react'
 import Reveal from '../components/Reveal'
 import Ecosystem from './Ecosystem'
-const navCards = [
-  {
-    title: 'About',
-    description: 'Background, values, and the path that shapes my work.',
-    to: '/about',
-    icon: <Compass className="text-teal" size={20} />,
-  },
-  {
-    title: 'Research',
-    description: 'Focus areas in diagnostics, biothreat mitigation, and sustainability.',
-    to: '/research',
-    icon: <FlaskConical className="text-teal" size={20} />,
-  },
-  {
-    title: 'Ecosystem',
-    description: 'Building bridges between academia, startups, and policy.',
-    to: '/ecosystem',
-    icon: <Sparkles className="text-teal" size={20} />,
-  },
-  {
-    title: 'Writings',
-    description: 'Reflections on ethics, systems, and leadership.',
-    to: '/writings',
-    icon: <BookOpen className="text-teal" size={20} />,
-  },
-]
+// const navCards = [
+//   {
+//     title: 'About',
+//     description: 'Background, values, and the path that shapes my work.',
+//     to: '/about',
+//     icon: <Compass className="text-teal" size={20} />,
+//   },
+//   {
+//     title: 'Research',
+//     description: 'Focus areas in diagnostics, biothreat mitigation, and sustainability.',
+//     to: '/research',
+//     icon: <FlaskConical className="text-teal" size={20} />,
+//   },
+//   {
+//     title: 'Ecosystem',
+//     description: 'Building bridges between academia, startups, and policy.',
+//     to: '/ecosystem',
+//     icon: <Sparkles className="text-teal" size={20} />,
+//   },
+//   {
+//     title: 'Associations',
+//     description: 'Reflections on ethics, systems, and leadership.',
+//     to: '/associations',
+//     icon: <BookOpen className="text-teal" size={20} />,
+//   },
+// ]
 
 const Home = () => {
   return (
@@ -114,7 +114,7 @@ const Home = () => {
               <div className="flex items-center gap-3 pt-1">
                 <div className="w-12 h-12 rounded-full bg-gradient-to-br from-ink to-slate" />
                 <div>
-                  <p className="font-semibold text-ink">Dr. Shivakiran Makam</p>
+                  <p className="font-semibold text-ink">Dr. Inv. Shivakiran Makam</p>
                   <p className="text-sm text-ink/60">Biotechnology | Systems | Ethics</p>
                 </div>
               </div>
@@ -123,7 +123,7 @@ const Home = () => {
         </motion.div>
       </section>
 
-      <section className="space-y-6">
+      {/* <section className="space-y-6">
         <Reveal className="flex items-center justify-between">
           <h2 className="text-2xl font-heading text-ink">Explore the work</h2>
           <span className="text-sm text-ink/60">Navigation shortcuts</span>
@@ -156,7 +156,7 @@ const Home = () => {
             </motion.div>
           ))}
         </div>
-      </section>
+      </section> */}
       {/* Ecosystem section added at the end */}
       <section id="ecosystem" className="scroll-mt-24">
         <Ecosystem />

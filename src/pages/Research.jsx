@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { FlaskConical, Microscope, Shield, Leaf } from 'lucide-react'
 import Reveal from '../components/Reveal'
+import Work from './Work'
 
 const researchAreas = [
   {
@@ -31,11 +32,6 @@ const Research = () => {
       <div className="space-y-3">
         <p className="text-sm uppercase tracking-[0.25em] text-ink/60">Research</p>
         <h1 className="text-3xl font-heading text-ink">Translational biotechnology focus areas</h1>
-        <p className="text-ink/70 max-w-3xl">
-          Focused on applicable science that bridges discovery and deployment. Each area
-          below includes placeholder descriptions that can be expanded with detailed findings and
-          outcomes.
-        </p>
       </div>
 
       <div className="grid md:grid-cols-2 gap-5">
@@ -53,6 +49,12 @@ const Research = () => {
           </Reveal>
         ))}
       </div>
+
+      {/* Work section added at the end */}
+      <section id="work" className="scroll-mt-24">
+        <Work />
+      </section>
+      
     </div>
   )
 }

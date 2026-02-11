@@ -58,7 +58,7 @@ const Contact = () => {
     <div className="space-y-10">
       <div className="space-y-3">
         <p className="text-sm uppercase tracking-[0.25em] text-ink/60">Work With Me</p>
-        <h1 className="text-3xl font-heading text-ink">Let’s build purposeful biotech together</h1>
+        <h1 className="text-3xl font-heading text-ink">Let’s build purposeful future</h1>
         <p className="text-ink/70 max-w-3xl">
           Collaborations that combine scientific rigor with ethical, systems-informed leadership.
           Choose the best way to work together and reach out using the form below.

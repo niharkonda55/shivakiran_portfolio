@@ -12,7 +12,7 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <p className="text-sm uppercase tracking-[0.2em] text-ink/60">
-            Dr. Shivakiran Makam
+            Dr. Inv. Shivakiran Makam
             </p>
             <p className="text-xl font-semibold text-ink">
               Biotechnology Scientist & Innovation Leader
@@ -76,7 +76,7 @@ const Footer = () => {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-10 text-sm text-ink/60">
           <div className="flex items-center gap-4">
             <Link to="/about" className="hover:text-ink transition-colors">
-              About
+              About Me
             </Link>
             <Link to="/research" className="hover:text-ink transition-colors">
               Research
@@ -85,7 +85,7 @@ const Footer = () => {
               Work With Me
             </Link>
           </div>
-          <p>© {new Date().getFullYear()} Dr. Shivakiran Makam All rights reserved.</p>
+          <p>© {new Date().getFullYear()} All rights reserved.</p>
         </div>
       </div>
     </footer>

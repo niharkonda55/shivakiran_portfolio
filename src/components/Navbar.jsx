@@ -5,10 +5,10 @@ import { Menu, X } from 'lucide-react'
 
 const links = [
   { to: '/', label: 'Home' },
-  { to: '/about', label: 'About' },
+  { to: '/about', label: 'About Me' },
   { to: '/research', label: 'Research' },
   // { to: '/ecosystem', label: 'Ecosystem' },
-  { to: '/writings', label: 'Writings' },
+  { to: '/associations', label: 'Associations' },
   { to: '/contact', label: 'Work With Me' },
 ]
 
@@ -44,10 +44,10 @@ const Navbar = () => {
 
           <div>
             <p className="text-xs uppercase tracking-[0.28em] text-ink/60">
-              Portfolio
+              Dr. Inv. Shivakiran Makam
             </p>
             <p className="text-lg font-semibold text-ink">
-              Biotech Leader
+              Innovation champion 
             </p>
           </div>
         </Link>

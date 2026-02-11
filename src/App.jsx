@@ -5,7 +5,7 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Research from './pages/Research'
 import Ecosystem from './pages/Ecosystem'
-import Writings from './pages/Writings'
+import Associations from './pages/Associations'
 import Contact from './pages/Contact'
 import Work from './pages/Work'
 
@@ -29,7 +29,7 @@ const App = () => {
         <Route path="about" element={<About />} />
         <Route path="research" element={<Research />} />
         <Route path="ecosystem" element={<Ecosystem />} />
-        <Route path="writings" element={<Writings />} />
+        <Route path="associations" element={<Associations />} />
         <Route path="contact" element={<Contact />} />
         {/* <Route path="work" element={<Work />} /> */}
       </Route>
