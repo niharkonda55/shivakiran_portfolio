@@ -1,8 +1,14 @@
-import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
-import { ArrowRight, Compass, Sparkles, BookOpen, FlaskConical } from 'lucide-react'
-import Reveal from '../components/Reveal'
-import Ecosystem from './Ecosystem'
+import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import {
+  ArrowRight,
+  Compass,
+  Sparkles,
+  BookOpen,
+  FlaskConical,
+} from "lucide-react";
+import Reveal from "../components/Reveal";
+import Ecosystem from "./Ecosystem";
 // const navCards = [
 //   {
 //     title: 'About',
@@ -45,8 +51,8 @@ const Home = () => {
               Biotechnology Scientist & Innovation Leader
             </h1>
             <p className="text-lg text-ink/80 leading-relaxed">
-              Integrating modern science with systems thinking, ethics, and ancient wisdom to build
-              purpose-driven solutions.
+              Integrating modern science with systems thinking, ethics, and
+              ancient wisdom to build purpose-driven solutions.
             </p>
           </Reveal>
 
@@ -65,19 +71,34 @@ const Home = () => {
             </Link>
           </Reveal>
 
-          <Reveal delay={0.12} as="p" className="text-base text-ink/75 max-w-2xl">
-            Translating research into real-world impact through thoughtful design, ethical leadership,
-            and cross-disciplinary collaboration.
+          <Reveal
+            delay={0.12}
+            as="p"
+            className="text-base text-ink/75 max-w-2xl"
+          >
+            Translating research into real-world impact through thoughtful
+            design, ethical leadership, and cross-disciplinary collaboration.
           </Reveal>
 
           <Reveal delay={0.14} className="grid sm:grid-cols-3 gap-4">
             {[
-              { title: 'Translation', text: 'Research to deployment pathways.' },
-              { title: 'Ecosystems', text: 'Academia–industry–policy bridges.' },
-              { title: 'Ethics', text: 'Purpose-led, systems-informed design.' },
+              {
+                title: "Translation",
+                text: "Research to deployment pathways.",
+              },
+              {
+                title: "Ecosystems",
+                text: "Academia–industry–policy bridges.",
+              },
+              {
+                title: "Ethics",
+                text: "Purpose-led, systems-informed design.",
+              },
             ].map((item) => (
               <div key={item.title} className="glass rounded-2xl p-4">
-                <p className="text-xs uppercase tracking-[0.2em] text-ink/50">{item.title}</p>
+                <p className="text-xs uppercase tracking-[0.2em] text-ink/50">
+                  {item.title}
+                </p>
                 <p className="text-sm text-ink/75 mt-2">{item.text}</p>
               </div>
             ))}
@@ -88,7 +109,7 @@ const Home = () => {
           initial={{ opacity: 0, scale: 0.98 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 0.65, delay: 0.05, ease: 'easeOut' }}
+          transition={{ duration: 0.65, delay: 0.05, ease: "easeOut" }}
           className="relative"
         >
           <div className="absolute inset-0 bg-gradient-to-br from-ink/20 to-teal/16 blur-3xl rounded-full" />
@@ -104,18 +125,23 @@ const Home = () => {
                 />
               </div>
               <h3 className="text-2xl text-ink leading-snug">
-                I am a
-                Biotechnology Scientist-Innovation & Incubation leader-Policy & Ecosystem Architect.
+                I am a Biotechnology Scientist-Innovation & Incubation
+                leader-Policy & Ecosystem Architect.
               </h3>
               <div className="fade-divider" />
               <p className="text-ink/70 leading-relaxed">
-              I believe in the democratization of technology, backed by values for sustainable future.
+                I believe in the democratization of technology, backed by values
+                for sustainable future.
               </p>
               <div className="flex items-center gap-3 pt-1">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-ink to-slate" />
+                {/* <div className="w-12 h-12 rounded-full bg-gradient-to-br from-ink to-slate" /> */}
                 <div>
-                  <p className="font-semibold text-ink">Dr. Inv. Shivakiran Makam</p>
-                  <p className="text-sm text-ink/60">Biotechnology | Systems | Ethics</p>
+                  <p className="font-semibold text-ink">
+                    Dr. Inv. Shivakiran Makam
+                  </p>
+                  <p className="text-sm text-ink/60">
+                    Biotechnology | Systems | Ethics
+                  </p>
                 </div>
               </div>
             </div>
@@ -162,8 +188,7 @@ const Home = () => {
         <Ecosystem />
       </section>
     </div>
-  )
-}
+  );
+};
 
-export default Home
-
+export default Home;
