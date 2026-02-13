@@ -1,17 +1,17 @@
 import { motion } from "framer-motion";
-import { FileText, Award, Lightbulb, BookOpen, PenTool } from "lucide-react";
+import { FileText, Lightbulb, BookOpen } from "lucide-react";
 import Reveal from "../components/Reveal";
 
 const Work = () => {
   return (
-    <div className="space-y-12">
+    <div className="space-y-16">
       {/* Header */}
-      <Reveal className="space-y-3">
-        <p className="text-sm uppercase tracking-[0.25em] text-ink/60">Work</p>
-        <h1 className="text-3xl font-heading text-ink">
+      <Reveal className="space-y-4">
+        <p className="text-sm uppercase tracking-[0.25em] text-navy/60 font-medium">Work</p>
+        <h1 className="text-3xl font-heading text-navy leading-tight">
           Research contributions, patents, and impact
         </h1>
-        <p className="text-ink/70 max-w-3xl">
+        <p className="text-charcoal/80 max-w-3xl text-lg leading-relaxed">
           A selection of patents, publications, research initiatives, and
           recognitions across biotechnology, public health, and innovation
           ecosystems.
@@ -19,14 +19,14 @@ const Work = () => {
       </Reveal>
 
       {/* PATENTS */}
-      <Reveal className="space-y-6">
-        <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-teal/10 text-ink">
+      <Reveal className="space-y-8">
+        <div className="flex items-center gap-3 border-b border-navy/10 pb-2">
+          <div className="p-2.5 rounded-lg bg-gold/10 text-navy">
             <Lightbulb size={24} />
           </div>
-          <h2 className="text-2xl font-heading text-ink">Patents</h2>
+          <h2 className="text-2xl font-heading text-navy">Patents</h2>
         </div>
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid md:grid-cols-2 gap-5">
           {[
             "Paper-Based Method for Identifying Bacterial Endospores and Applications (India Patent Grant: 333961)",
             "A Monoclonal Antibody Specific for Rea1-C of Bacillus Anthracis and a Process for Preparation  (India Patent Grant: 305081)",
@@ -38,25 +38,31 @@ const Work = () => {
             <motion.div
               key={idx}
               whileHover={{ y: -4 }}
-              className="glass p-4 rounded-xl border border-ink/5 text-ink/80 text-sm leading-relaxed shadow-sm"
+              className="glass p-6 rounded-xl border-l-4 border-gold bg-ivory shadow-sm hover:shadow-card-hover transition-all text-charcoal/90 text-sm leading-relaxed"
             >
+              <span className="text-navy font-semibold block mb-2">Patent {idx + 1}</span>
               {patent}
             </motion.div>
           ))}
         </div>
       </Reveal>
 
+      {/* Image Placeholder */}
+      <Reveal className="w-full h-64 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner my-8">
+        <span className="text-navy/30 italic font-heading text-lg">Lab / Research Image Placeholder</span>
+      </Reveal>
+
       {/* PUBLICATIONS */}
-      <Reveal className="space-y-6">
-        <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-teal/10 text-ink">
+      <Reveal className="space-y-8">
+        <div className="flex items-center gap-3 border-b border-navy/10 pb-2">
+          <div className="p-2.5 rounded-lg bg-gold/10 text-navy">
             <FileText size={24} />
           </div>
-          <h2 className="text-2xl font-heading text-ink">
+          <h2 className="text-2xl font-heading text-navy">
             Selected Publications
           </h2>
         </div>
-        <div className="space-y-3">
+        <div className="space-y-4">
           {[
             "2024 — Recombinant OmpA cross-reactivity study, Journal of Pure and Applied Microbiology",
             "2020 — Neutralizing monoclonal antibody against Salmonella, Applied Microbiology & Biotechnology",
@@ -66,8 +72,9 @@ const Work = () => {
           ].map((pub, idx) => (
             <div
               key={idx}
-              className="glass p-4 rounded-xl border border-ink/5 text-ink/80 text-sm leading-relaxed"
+              className="glass p-5 rounded-xl border border-navy/5 text-charcoal/80 text-sm leading-relaxed hover:bg-white transition-colors flex items-center gap-4"
             >
+              <span className="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>
               {pub}
             </div>
           ))}
@@ -75,15 +82,15 @@ const Work = () => {
       </Reveal>
 
       {/* PROJECTS */}
-      <Reveal className="space-y-6">
-        <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-teal/10 text-ink">
+      <Reveal className="space-y-8">
+        <div className="flex items-center gap-3 border-b border-navy/10 pb-2">
+          <div className="p-2.5 rounded-lg bg-gold/10 text-navy">
             <BookOpen size={24} />
           </div>
-          <h2 className="text-2xl font-heading text-ink">Projects</h2>
+          <h2 className="text-2xl font-heading text-navy">Projects</h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid md:grid-cols-2 gap-5">
           {[
             {
               title: "Vaccine Development Research",
@@ -95,77 +102,27 @@ const Work = () => {
             },
             {
               title: "Energy Security Initiatives",
-              text: "",
+              text: "Strategic initiatives focused on sustainable energy solutions and policy frameworks for long-term security.",
             },
             {
               title: "Affordable Protein Production",
-              text: "",
+              text: "Researching scalable methods for high-quality protein production to address nutritional challenges in developing regions.",
             },
           ].map((project, idx) => (
             <div
               key={idx}
-              className="glass p-5 rounded-2xl border border-ink/5 hover:shadow-md transition"
+              className="glass p-6 rounded-xl border border-navy/5 hover:shadow-card-hover transition-all duration-300 bg-white/50"
             >
-              <h3 className="text-lg font-semibold text-ink mb-2">
+              <h3 className="text-lg font-semibold text-navy mb-3 group-hover:text-gold transition-colors">
                 {project.title}
               </h3>
-              <p className="text-ink/70 text-sm leading-relaxed">
-                {project.text}
+              <p className="text-charcoal/70 text-sm leading-relaxed">
+                {project.text || "Coming soon..."}
               </p>
             </div>
           ))}
         </div>
       </Reveal>
-
-      {/* AWARDS */}
-      {/* <Reveal className="space-y-6">
-        <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-teal/10 text-ink">
-            <Award size={24} />
-          </div>
-          <h2 className="text-2xl font-heading text-ink">Awards & Recognition</h2>
-        </div>
-        <div className="grid sm:grid-cols-2 gap-4">
-          {[
-            '2024 — Under45 NextGen Healthcare Changemakers Award',
-            '2013 — Technology Group Award, Defence Food Research Laboratory',
-            'Best Research Paper Award, DFRL Mysore',
-            'UGC CSIR Fellowships & academic distinctions',
-          ].map((award, idx) => (
-            <div
-              key={idx}
-              className="glass p-4 rounded-xl border border-ink/5 text-ink/80 flex items-center gap-3"
-            >
-              <span className="w-1.5 h-1.5 rounded-full bg-teal shrink-0" />
-              <span>{award}</span>
-            </div>
-          ))}
-        </div>
-      </Reveal> */}
-
-      {/* BLOG */}
-      {/* <Reveal className="space-y-6">
-        <div className="flex items-center gap-3">
-          <div className="p-2 rounded-lg bg-teal/10 text-ink">
-            <PenTool size={24} />
-          </div>
-          <h2 className="text-2xl font-heading text-ink">Writing & Blogs</h2>
-        </div>
-        <div className="glass p-6 rounded-2xl border border-ink/5 flex items-center justify-between group hover:bg-white/60 transition-colors">
-          <div>
-            <h3 className="text-lg font-semibold text-ink">LinkedIn Articles</h3>
-            <p className="text-sm text-ink/60 mt-1">Updates on ecosystem building and policy.</p>
-          </div>
-          <a
-            href="https://www.linkedin.com/in/dr-inv-shivakiran-makam-5006a350/recent-activity/articles/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-4 py-2 rounded-full bg-teal/10 text-teal text-sm font-semibold group-hover:bg-teal group-hover:text-white transition-all"
-          >
-            View Articles
-          </a>
-        </div>
-      </Reveal> */}
     </div>
   );
 };

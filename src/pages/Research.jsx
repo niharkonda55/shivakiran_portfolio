@@ -28,33 +28,42 @@ const researchAreas = [
 
 const Research = () => {
   return (
-    <div className="space-y-8">
-      <div className="space-y-3">
-        <p className="text-sm uppercase tracking-[0.25em] text-ink/60">Research</p>
-        <h1 className="text-3xl font-heading text-ink">Translational biotechnology focus areas</h1>
-      </div>
+    <div className="space-y-16">
+      <Reveal className="space-y-4">
+        <p className="text-sm uppercase tracking-[0.25em] text-navy/60 font-medium">Research</p>
+        <h1 className="text-3xl font-heading text-navy leading-tight">Translational biotechnology focus areas</h1>
+        <p className="text-charcoal/80 max-w-3xl text-lg leading-relaxed">
+          Exploring the intersection of biotechnology, sustainability, and public health through innovative research and development.
+        </p>
+      </Reveal>
 
-      <div className="grid md:grid-cols-2 gap-5">
+      <div className="grid md:grid-cols-2 gap-6">
         {researchAreas.map((area, idx) => (
           <Reveal
             key={area.title}
             delay={idx * 0.05}
-            className="glass rounded-2xl p-6 border border-ink/5"
+            className="glass rounded-xl p-6 border-l-4 border-gold bg-ivory/50 hover:shadow-card-hover transition-all group"
           >
-            <div className="flex items-center gap-3 mb-3">
-              <div className="p-3 rounded-xl bg-teal/10 text-ink">{area.icon}</div>
-              <h3 className="text-xl font-semibold text-ink">{area.title}</h3>
+            <div className="flex items-center gap-3 mb-4">
+              <div className="p-3 rounded-xl bg-gold/10 text-navy group-hover:bg-gold group-hover:text-white transition-colors duration-300">{area.icon}</div>
+              <h3 className="text-xl font-semibold text-navy group-hover:text-gold transition-colors">{area.title}</h3>
             </div>
-            <p className="text-ink/70 leading-relaxed">{area.description}</p>
+            <p className="text-charcoal/70 leading-relaxed text-sm">{area.description}</p>
           </Reveal>
         ))}
       </div>
 
+      {/* Visual Break with Placeholder */}
+      <Reveal className="w-full h-72 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner my-10 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-navy/5 to-gold/5 opacity-50" />
+        <span className="text-navy/20 italic font-heading text-xl z-10">Scientific Research / Lab Image Placeholder</span>
+      </Reveal>
+
       {/* Work section added at the end */}
-      <section id="work" className="scroll-mt-24">
+      <section id="work" className="scroll-mt-24 pt-10 border-t border-navy/5">
         <Work />
       </section>
-      
+
     </div>
   )
 }

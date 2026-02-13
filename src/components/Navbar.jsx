@@ -17,9 +17,9 @@ const NavLinkItem = ({ to, label, onClick }) => (
     to={to}
     onClick={onClick}
     className={({ isActive }) =>
-      `text-sm font-medium px-3 py-2 rounded-full transition-colors ${isActive
-        ? 'text-ink bg-white shadow-sm'
-        : 'text-ink/80 hover:text-ink hover:bg-white/60'
+      `text-sm font-medium px-4 py-2 rounded-full transition-all duration-300 ${isActive
+        ? 'text-navy bg-gold/10 font-semibold shadow-sm border border-gold/20'
+        : 'text-navy/70 hover:text-navy hover:bg-ivory'
       }`
     }
   >
@@ -31,10 +31,10 @@ const Navbar = () => {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-white/80 border-b border-ink/5 shadow-sm">
+    <header className="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-white/90 border-b border-navy/5 shadow-sm">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3">
-          <div className="w-11 h-11 rounded-full overflow-hidden shadow-sm border border-ink/10 bg-white">
+        <Link to="/" className="flex items-center gap-3 group">
+          <div className="w-11 h-11 rounded-full overflow-hidden shadow-md border border-navy/10 bg-white group-hover:border-gold/30 transition-colors">
             <img
               src="/client_logo.jpeg"
               alt="Client Logo"
@@ -43,17 +43,17 @@ const Navbar = () => {
           </div>
 
           <div>
-            <p className="text-xs uppercase tracking-[0.28em] text-ink/60">
+            <p className="text-[10px] uppercase tracking-[0.2em] text-navy/50 font-medium">
               Dr. Inv. Shivakiran Makam
             </p>
-            <p className="text-lg font-semibold text-ink">
-              Innovation champion 
+            <p className="text-lg font-heading font-semibold text-navy group-hover:text-gold transition-colors duration-300">
+              Innovation Champion
             </p>
           </div>
         </Link>
 
 
-        <nav className="hidden md:flex items-center gap-1">
+        <nav className="hidden md:flex items-center gap-2">
           {links.map((link) => (
             <NavLinkItem key={link.to} {...link} />
           ))}
@@ -63,7 +63,7 @@ const Navbar = () => {
           <button
             type="button"
             aria-label="Toggle navigation"
-            className="p-2 rounded-full border border-ink/10 bg-white/90 text-ink shadow-sm"
+            className="p-2 rounded-full border border-navy/10 bg-white text-navy shadow-sm hover:bg-ivory"
             onClick={() => setOpen((prev) => !prev)}
           >
             {open ? <X size={20} /> : <Menu size={20} />}
@@ -77,9 +77,9 @@ const Navbar = () => {
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: 'auto', opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            className="md:hidden bg-white/95 border-t border-ink/5 shadow-lg"
+            className="md:hidden bg-white/95 border-t border-navy/5 shadow-lg overflow-hidden"
           >
-            <div className="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-2">
+            <div className="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-2">
               {links.map((link) => (
                 <NavLinkItem key={link.to} {...link} onClick={() => setOpen(false)} />
               ))}
@@ -90,6 +90,5 @@ const Navbar = () => {
     </header>
   )
 }
-
 export default Navbar
 

@@ -28,33 +28,32 @@ const themes = [
 
 const Ecosystem = () => {
   return (
-    <div className="space-y-8">
-      <div className="space-y-3">
-        <p className="text-sm uppercase tracking-[0.25em] text-ink/60">Ecosystem</p>
-        <h1 className="text-3xl font-heading text-ink">Building Innovation Ecosystems</h1>
-        <p className="text-ink/70 max-w-3xl">
+    <div className="space-y-12">
+      <Reveal className="space-y-4">
+        <p className="text-sm uppercase tracking-[0.25em] text-navy/60 font-medium">Ecosystem</p>
+        <h1 className="text-3xl sm:text-4xl font-heading text-navy leading-tight">Building Innovation Ecosystems</h1>
+        <p className="text-charcoal/80 max-w-3xl text-lg leading-relaxed">
           Building purpose-driven innovation ecosystems across academia, startups, and policy platforms,
           with a focus on translating science into sustainable societal impact.
         </p>
-      </div>
+      </Reveal>
 
       <div className="grid md:grid-cols-2 gap-5">
         {themes.map((item, idx) => (
           <Reveal
             key={item.title}
             delay={idx * 0.05}
-            className="glass rounded-2xl p-6 border border-ink/5"
+            className="glass rounded-xl p-6 border-l-4 border-gold bg-ivory/50 hover:shadow-card-hover transition-all"
           >
-            <div className="flex items-center gap-3 mb-3">
-              <div className="p-3 rounded-xl bg-teal/10 text-ink">{item.icon}</div>
-              <h3 className="text-xl font-semibold text-ink">{item.title}</h3>
+            <div className="flex items-center gap-3 mb-4">
+              <div className="p-3 rounded-xl bg-gold/10 text-navy">{item.icon}</div>
+              <h3 className="text-xl font-semibold text-navy">{item.title}</h3>
             </div>
-            <p className="text-ink/70 leading-relaxed">{item.description}</p>
+            <p className="text-charcoal/70 leading-relaxed text-sm">{item.description}</p>
           </Reveal>
         ))}
       </div>
     </div>
   )
 }
-
 export default Ecosystem

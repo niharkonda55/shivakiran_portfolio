@@ -10,7 +10,7 @@ import Contact from './pages/Contact'
 import Work from './pages/Work'
 
 const Layout = () => (
-  <div className="min-h-screen flex flex-col bg-sand text-ink">
+  <div className="min-h-screen flex flex-col text-charcoal font-body antialiased selection:bg-gold selection:text-white">
     <Navbar />
     <main className="flex-1 pt-24 pb-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">

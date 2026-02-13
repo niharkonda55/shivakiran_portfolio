@@ -1,35 +1,37 @@
 import { motion } from "framer-motion";
 import Reveal from "../components/Reveal";
-import { FileText, Award, Lightbulb, BookOpen, PenTool } from "lucide-react";
+import { Award, PenTool } from "lucide-react";
 
 const About = () => {
   return (
-    <div className="space-y-12">
-      <div className="grid md:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
-        <Reveal className="space-y-4">
-          <div className="pill bg-white/70 border border-ink/10 text-ink/70 w-fit">
+    <div className="space-y-16">
+      <div className="grid md:grid-cols-[1.1fr_0.9fr] gap-10 items-start">
+        <Reveal className="space-y-6">
+          <div className="pill bg-ivory border border-navy/10 text-navy/70 w-fit font-medium">
             About · Biography
           </div>
-          <h1 className="text-3xl sm:text-4xl font-heading text-ink">
+          <h1 className="text-3xl sm:text-4xl font-heading text-navy leading-tight">
             Science, innovation, and ecosystem leadership.
           </h1>
-          <p className="text-lg text-ink/75 leading-relaxed">
-            I am a biotechnology scientist and innovation leader with extensive
-            experience in research translation, startup incubation,
-            academic–industry collaboration, and ecosystem design.
-          </p>
-          <p className="text-lg text-ink/75 leading-relaxed">
-            My journey is devoted to nurturing purpose-led ecosystems—where
-            ideas are rooted in context, founders are guided by intent, and
-            progress is measured not only by scale, but by sustainability,
-            dignity, and long-term impact.
-          </p>
-          <p className="text-lg text-ink/75 leading-relaxed">
-            I believe innovation is a responsibility, not just an outcome.
-            Inspired by Indian wisdom and systems thinking, my work is guided by
-            the idea that technology must serve life in its entirety—people,
-            communities, and nature.
-          </p>
+          <div className="space-y-4 text-lg text-charcoal/80 leading-relaxed">
+            <p>
+              I am a biotechnology scientist and innovation leader with extensive
+              experience in research translation, startup incubation,
+              academic–industry collaboration, and ecosystem design.
+            </p>
+            <p>
+              My journey is devoted to nurturing purpose-led ecosystems—where
+              ideas are rooted in context, founders are guided by intent, and
+              progress is measured not only by scale, but by sustainability,
+              dignity, and long-term impact.
+            </p>
+            <p>
+              I believe innovation is a responsibility, not just an outcome.
+              Inspired by Indian wisdom and systems thinking, my work is guided by
+              the idea that technology must serve life in its entirety—people,
+              communities, and nature.
+            </p>
+          </div>
         </Reveal>
 
         <motion.div
@@ -37,44 +39,52 @@ const About = () => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.6, delay: 0.05, ease: "easeOut" }}
-          className="glass rounded-3xl p-8 flex flex-col items-center text-center gap-4"
+          className="glass rounded-3xl p-8 flex flex-col items-center text-center gap-6 border-t-4 border-gold bg-white/80"
         >
           <img
             src="/photo.JPG"
             alt="photo"
             className="w-28 h-28 rounded-full object-cover"
           />
+          {/* Image Placeholder */}
+          {/* <div className="w-32 h-32 rounded-full bg-ivory border-2 border-gold/20 flex items-center justify-center shadow-inner relative overflow-hidden group">
+            <div className="absolute inset-0 bg-gold/5 group-hover:bg-gold/10 transition-colors duration-300" />
+            <span className="text-xs font-medium text-navy/30 uppercase tracking-widest z-10">Photo</span>
+          </div> */}
+
           <div>
-            <p className="text-sm uppercase tracking-[0.2em] text-ink/60">
+            <p className="text-xs uppercase tracking-[0.2em] text-gold font-bold mb-2">
               Profile
             </p>
-            <p className="text-xl font-semibold text-ink">
+            <p className="text-2xl font-heading text-navy">
               Dr. Inv. Shivakiran Makam
             </p>
-            <p className="text-ink/70 mt-2">
-              Innovation is an outcome of creative mindset. Innovation and
-              entrepreneurship are suffixes to science and technology.
+            <p className="text-charcoal/70 mt-3 text-sm italic">
+              "Innovation is an outcome of creative mindset. Innovation and
+              entrepreneurship are suffixes to science and technology."
             </p>
           </div>
-          <div className="fade-divider" />
-          <div className="grid grid-cols-2 gap-3 w-full text-left">
+
+          <div className="fade-divider opacity-50" />
+
+          <div className="grid grid-cols-2 gap-4 w-full text-left">
             <div>
-              <p className="text-sm text-ink/60">Core Themes</p>
-              <p className="font-semibold text-ink mt-1">Systems Thinking</p>
-              <p className="font-semibold text-ink">Purpose-led Innovation</p>
+              <p className="text-xs uppercase text-navy/40 tracking-wider mb-1">Core Themes</p>
+              <p className="font-semibold text-navy text-sm">Systems Thinking</p>
+              <p className="font-semibold text-navy text-sm">Purpose-led Innovation</p>
             </div>
             <div>
-              <p className="text-sm text-ink/60">Collaboration</p>
-              <p className="font-semibold text-ink mt-1">
-                Science ↔ Society Translation
+              <p className="text-xs uppercase text-navy/40 tracking-wider mb-1">Collaboration</p>
+              <p className="font-semibold text-navy text-sm">
+                Science ↔ Society
               </p>
-              <p className="font-semibold text-ink">Institution Building</p>
+              <p className="font-semibold text-navy text-sm">Institution Building</p>
             </div>
           </div>
         </motion.div>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-4">
+      <div className="grid md:grid-cols-3 gap-5">
         {[
           {
             heading: "Focus",
@@ -91,27 +101,28 @@ const About = () => {
         ].map((item) => (
           <Reveal
             key={item.heading}
-            className="glass rounded-2xl p-5 card-hover"
+            className="glass rounded-xl p-6 card-hover border-t border-white/50"
           >
-            <p className="text-xs uppercase tracking-[0.2em] text-ink/50">
+            <p className="text-xs uppercase tracking-[0.2em] text-gold font-semibold">
               {item.heading}
             </p>
-            <p className="text-ink/75 mt-2 leading-relaxed">{item.body}</p>
+            <p className="text-charcoal/80 mt-3 leading-relaxed">{item.body}</p>
           </Reveal>
         ))}
       </div>
+
       {/* Journey Section */}
-      <div className="space-y-8">
+      <div className="space-y-10">
         <Reveal>
-          <div className="pill bg-white/70 border border-ink/10 text-ink/70 w-fit">
+          <div className="pill bg-ivory border border-navy/10 text-navy/70 w-fit font-medium">
             Journey
           </div>
-          <h2 className="text-2xl sm:text-3xl font-heading text-ink mt-3">
+          <h2 className="text-3xl font-heading text-navy mt-4">
             From science to ecosystems and entrepreneurship
           </h2>
         </Reveal>
 
-        <div className="space-y-6 text-lg text-ink/75 leading-relaxed">
+        <div className="space-y-6 text-lg text-charcoal/80 leading-relaxed border-l-2 border-gold/20 pl-6 md:pl-10">
           <Reveal>
             <p>
               My educational roots are grounded in Sri Sathya Sai value-based
@@ -179,14 +190,30 @@ const About = () => {
         </div>
       </div>
 
+      {/* Visual Break with Placeholder */}
+      <Reveal className="w-full h-[420px] rounded-2xl overflow-hidden border border-navy/5 shadow-inner flex items-center justify-center bg-ivory">
+
+        <img
+          src="/about_2.jpeg"
+          alt="photo"
+          className="w-[130%] h-full object-cover object-[50%_25%]"
+        />
+
+      </Reveal>
+
+
+
+
+
+
       <div className="space-y-8">
         {/* AWARDS */}
         <Reveal className="space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2 rounded-lg bg-teal/10 text-ink">
+            <div className="p-2.5 rounded-lg bg-gold/10 text-navy">
               <Award size={24} />
             </div>
-            <h2 className="text-2xl font-heading text-ink">
+            <h2 className="text-2xl font-heading text-navy">
               Awards & Recognition
             </h2>
           </div>
@@ -199,10 +226,10 @@ const About = () => {
             ].map((award, idx) => (
               <div
                 key={idx}
-                className="glass p-4 rounded-xl border border-ink/5 text-ink/80 flex items-center gap-3"
+                className="glass p-5 rounded-xl border border-navy/5 text-charcoal/90 flex items-start gap-3 hover:shadow-card-hover transition-all"
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-teal shrink-0" />
-                <span>{award}</span>
+                <span className="w-2 h-2 rounded-full bg-gold shrink-0 mt-2" />
+                <span className="leading-snug">{award}</span>
               </div>
             ))}
           </div>
@@ -211,25 +238,25 @@ const About = () => {
         {/* BLOG */}
         <Reveal className="space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2 rounded-lg bg-teal/10 text-ink">
+            <div className="p-2.5 rounded-lg bg-gold/10 text-navy">
               <PenTool size={24} />
             </div>
-            <h2 className="text-2xl font-heading text-ink">Writing & Blogs</h2>
+            <h2 className="text-2xl font-heading text-navy">Writing & Blogs</h2>
           </div>
-          <div className="glass p-6 rounded-2xl border border-ink/5 flex items-center justify-between group hover:bg-white/60 transition-colors">
-            <div>
-              <h3 className="text-lg font-semibold text-ink">
+          <div className="glass p-8 rounded-2xl border border-navy/5 flex flex-col sm:flex-row sm:items-center justify-between group hover:bg-white transition-colors shadow-sm hover:shadow-card">
+            <div className="mb-4 sm:mb-0">
+              <h3 className="text-xl font-semibold text-navy">
                 LinkedIn Articles
               </h3>
-              <p className="text-sm text-ink/60 mt-1">
-                Updates on ecosystem building and policy.
+              <p className="text-charcoal/60 mt-2">
+                Updates on ecosystem building, policy insights, and thought leadership.
               </p>
             </div>
             <a
               href="https://www.linkedin.com/in/dr-inv-shivakiran-makam-5006a350/recent-activity/articles/"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2 rounded-full bg-teal/10 text-teal text-sm font-semibold group-hover:bg-teal group-hover:text-white transition-all"
+              className="px-6 py-2.5 rounded bg-navy text-white text-sm font-medium hover:bg-gold transition-colors duration-300 shadow-sm"
             >
               View Articles
             </a>
