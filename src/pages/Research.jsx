@@ -54,10 +54,10 @@ const Research = () => {
       </div>
 
       {/* Visual Break with Placeholder */}
-      <Reveal className="w-full h-72 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner my-10 relative overflow-hidden">
+      {/* <Reveal className="w-full h-72 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner my-10 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-navy/5 to-gold/5 opacity-50" />
         <span className="text-navy/20 italic font-heading text-xl z-10">Scientific Research / Lab Image Placeholder</span>
-      </Reveal>
+      </Reveal> */}
 
       {/* Work section added at the end */}
       <section id="work" className="scroll-mt-24 pt-10 border-t border-navy/5">

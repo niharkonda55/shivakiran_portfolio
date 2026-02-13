@@ -31,7 +31,7 @@ try {
     $mail->Port = 587;
 
     $mail->setFrom('niharthree03@gmail.com', 'Portfolio');
-    $mail->addAddress('niharthree03@gmail.com');
+    $mail->addAddress('shivasaimsk@gmail.com');
     $mail->addReplyTo($email, $name);
 
     $mail->Subject = 'Portfolio Contact';

@@ -47,10 +47,10 @@ const Work = () => {
         </div>
       </Reveal>
 
-      {/* Image Placeholder */}
+      {/* Image Placeholder
       <Reveal className="w-full h-64 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner my-8">
         <span className="text-navy/30 italic font-heading text-lg">Lab / Research Image Placeholder</span>
-      </Reveal>
+      </Reveal> */}
 
       {/* PUBLICATIONS */}
       <Reveal className="space-y-8">
