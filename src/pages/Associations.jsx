@@ -26,38 +26,127 @@ const associations = [
   {
     category: 'National Initiatives',
     items: [
-      { name: 'Atal Incubation Centre – Sri Krishnadevaraya University (AIM)', description: 'Fostering innovation and entrepreneurship under the Atal Innovation Mission.', link: '#' },
-      { name: 'Strategic Alliances, Office of the Principal Scientific Advisor', description: 'Collaborating on national science and technology initiatives.', link: '#' },
-      { name: 'Startup20 – G20', description: 'Engaging with global startup ecosystems and policy frameworks.', link: '#' },
-      { name: 'Healthcare Continuum', description: 'Advancing healthcare solutions through strategic partnerships.', link: '#' },
-      { name: 'International Federation of Inventors’ Association', description: 'Supporting inventors and innovation on an international scale.', link: '#' },
+      {
+        name: 'Atal Incubation Centre – Sri Krishnadevaraya University (AIM)',
+        description: `As the manager and further CEO of AIC-SKU, played a significant role in designing the incubator, the policies, frameworks and best practices. I also designed a very successful and scalable business models for the incubator which was hailed by experts from this domain and our donors. It took us nearly 03 years to come up with a vision statement for our incubator which is to reverse migration of talent by entrepreneurial ecosystem through innovation and the use of technology in small towns and villages.
+                        
+                      I have motivated 100,000+ students, supported 100+ startups, 45 incubatees, handholding 40 Higher Educational Institutions, 06 universities, supported development of 8 technologies and conducted 100+ programs. 
+                      Some of the unique initiatives that I promoted-Enablement of Ex-servicemen through Entrepreneurship; capacity-building for the teachers; Business training in vernacular languages and such others that foster entrepreneurial ecosystem at the bottom of the pyramid`,
+        link: 'https://aic-sku.com/'
+      },
+      {
+        name: 'Strategic Alliances, Office of the Principal Scientific Advisor',
+        description: `As the white-collar volunteer and subject matter expert, I am involved in designing and executing the national initiatives such as RuTAGe Smart Village Centre, mission UTTHAN and miTTi Innovation Labs. Under these initiatives, my role is primarily to strategize, design the program, create partnership bridges and execution.`,
+        link: '#'
+      },
+      {
+        name: 'Startup20 – G20',
+        description: `It is also noteworthy to mention that I have been elected among all the CEOs of AICs & ACICs (100+) to represent Indian startup ecosystem in Startup20 under G20. I was a co-chair for alliance taskforce where I also authored first ever Policy Communique for startups on global stage. This communique has permanently become part of G20 resolution during India’s presidency in 2023. In 2024, I was selected by the Mission Director to represent India in Startup20, Brazil.`,
+        link: 'https://www.g20startup20.org/'
+      },
+      {
+        name: 'Healthcare Continuum',
+        description: `The purpose of Healthcare Continuum is Driving healthcare evolution with the Healthcare Continuum Portal Construct—a global knowledge-sharing platform. Connecting stakeholders, fostering collaboration, and democratizing information. Advocate for inclusivity, incentives, and continuous improvement.
+                        
+                      Under Healthcare Continuum, Global South Healthcare Journal is an international peer-reviewed journal with the aim to publish latest healthcare-related scholarly content of significant impact. The journal is envisioned as a Collaborative Journal for Healthcare Outreach in Global South.
+                      I offer my support and advise to Healthcare Continuum.`,
+        link: '#'
+      },
+      {
+        name: 'International Federation of Inventors’ Association',
+        description: `IFIA-Bharat is the Indian chapter of the International Federation of Inventors’ Associations (IFIA) — a global non-profit organisation founded in 1968 to promote innovation, invention and the interests of inventors worldwide. IFIA enjoys observer status with major international bodies like WIPO and the United Nations Economic and Social Council and maintains a presence in over 175 countries through member organisations.
+                        
+                        I am a board member of IFIA-Bharat and the First Indian citizen to be awarded ‘INV’ title by IFIA. As the board member, I support the organization in strategy, ecosystem development, though leadership, and capacity development.`,
+        link: 'https://ifia.com/'
+      },
     ],
   },
   {
     category: 'Indic Knowledge / Bharathiya Jnana Parampara',
     items: [
-      { name: 'Sri Maharshi Institute of Vedic Technology', description: 'Exploring ancient Indian scientific traditions and applications.', link: '#' },
-      { name: 'Krishibharatham', description: 'Promoting sustainable agricultural practices.', link: '#' },
-      { name: 'Khetivalah', description: 'Innovation in farming and rural development.', link: '#' },
-      { name: 'Jambudvipa Indigenous Resources Foundation', description: 'Preserving and utilizing indigenous resources for sustainable development.', link: '#' },
+      {
+        name: 'Sri Maharshi Institute of Vedic Technology',
+        description: `Srimaharshi Research Institute of Vedic Technology, famously known as SRIVT is a non-profit organization established in the year 2005 with an aim of unravelling the scientific and technical dimensions of Vedas and other ancient Indian scriptures. SRIVT’s main aim is to bridge the gap between Ancient Sciences with its modern counterparts enabling the scientists to explore the scientific perspective of Vedas. 
+                        SRIVT has developed about 58 technologies in nanomaterials which are largely used in defence, space and construction fields. Some of the notable clients are DRDO, ISRO.
+                        I am a member of Innovation, Incubation and Industrialization Committee.`,
+        link: 'http://srivt.in/'
+      },
+      {
+        name: 'Krishibharatham',
+        description: `Agriculture has been playing a vital role in the economy of Ancient Bharath. The extensive branch of knowledge in Agriculture called *Vaarta*. Krishibhatharam works based on traditional Indian agricultural knowledge. Krishibharatham work on soil fertility, productivity, quality management. We recommend exploring the integration of ancient wisdom and the ancient concept of soil management as a model for sustainable development of agriculture in India.`,
+        link: 'https://www.instagram.com/krishibharatham/?hl=en'
+      },
+      {
+        name: 'Jambudvipa Indigenous Resources Foundation',
+        description: `Key architect and founder of Jambudvipa Foundation. Our vision is to revive, preserve, and proliferate India’s indigenous agricultural wisdom by safeguarding native seeds, curating genetic and traditional knowledge, and empowering communities and entrepreneurs to co-create a resilient, regenerative, and sovereign food and farming future. Conserving native seeds, digitally documenting genetic data, traditional agrarian practices, validating time-tested practices of ayurveda/vrukshayurveda and other Indic wisdom are the mandates of this foundation. 
+                        Curating novel processing methods, designing suitable machinery and deploying them to the communities is our north star goal.`,
+        link: '#'
+      },
     ],
   },
   {
     category: 'Innovation & Entrepreneurship',
     items: [
-      { name: 'Section Infin8 Foundation', description: 'Supporting deep tech and social impact startups.', link: '#' },
-      { name: 'First World Community', description: 'Building a global community of innovators.', link: '#' },
-      { name: 'Directorial Advisors Consortium', description: 'Providing strategic advisory for growth and governance.', link: '#' },
-      { name: 'Tumkur Innovation Incubation and Entrepreneurship Council', description: 'Nurturing local talent and startups in Tumkur region.', link: '#' },
-      { name: 'ICFAI University', description: 'Academic and research collaborations.', link: '#' },
+      {
+        name: 'Section Infin8 Foundation',
+        description: `As the director, my vision is to elevate Tier-2 and Tier-3 regions of the nation into dynamic centers of 
+                        innovation and entrepreneurship for holistic development. For that, Section Infin8 Foundation is the ideal platform set up in Mangalore.`,
+        link: 'https://sectioninfin8.org/'
+      },
+      {
+        name: 'Tumkur Innovation Incubation and Entrepreneurship Council',
+        description: `Karnataka’s first incubator setup in a state-run university and the first to focus on problems in plantation value chain. 
+                        As a board member, I have played a significant role in designing, compliance, structuring and capacity building of the incubator board, executive team.`,
+        link: 'https://www.tiiec.in/'
+      },
+      {
+        name: 'Directorial Advisors Consortium',
+        description: `This organization is created under the patronage of Jus. MN Venkatachalaiah to lead and serve the Leadership Community 
+                        and Business Entities through Advocacy, Education, Ethical Business Practices and tools for success.
+                        
+                        As a Patron member, I work with DAC in strategy and collaboration.`,
+        link: 'https://directorialadvisors.com/'
+      },
+      {
+        name: 'First World Community',
+        description: `FWC aims to ignite 5,000 startups by 2028, fostering a limitless, toxic-free entrepreneurial India while uniting the world through innovation, sustainability, 
+                        and collective ambition. Led by Dr. CK Ashok Kumar, founding team of Cavin Kare group of companies, FWC committed to create startup culture in Tamil Nadu. 
+                        
+                      I actively contribute my time, community and advise to various works under FWC.`,
+        link: 'https://www.firstworldcommunity.org/'
+      },
+      {
+        name: 'Institute of Inspiring Innovations',
+        description: `The Institute of Inspiring Innovation (iii) is a new-age institute nurturing new age leaders through Innovation, Intrapreneurship and Entrepreneurship. 
+                        Innovation is a necessity now, and is a part and parcel of every sector. There is the potential to innovate in every person and you need a platform to nurture that potential. 
+                        The Institute of Inspiring Innovation is that platform. The individuals associated with helping you develop the potential are our coaches. 
+                        They play the role of catalysts and come with a rich background of real-life experiences, global exposure and have gone through the process of what it takes to innovate.`,
+        link: 'https://www.iii.today/'
+      },
     ],
   },
   {
     category: 'Healthcare Innovation',
     items: [
-      { name: 'Makers Nests Pvt Ltd', description: 'Developing medical devices and healthcare hardware.', link: '#' },
-      { name: 'Innaumation Pvt Ltd', description: 'Innovative solutions for healthcare challenges.', link: '#' },
-      { name: 'Cellf Therapeutics Pvt Ltd', description: 'Advancements in cellular therapeutics and regenerative medicine.', link: '#' },
+      {
+        name: 'Makers Nests Pvt Ltd',
+        description: `Makers Nest Private Limited is an innovation hub promoting, facilitating and driving the ideas, designs, innovations, products & services, 
+                        entrepreneurship and learning in the field of medical, healthcare and life sciences. Makers Nest Private Limited empowers 
+                        the medical & healthcare industry to develop and implement the newer perspective, approach, and way of working leading to innovation and compassion.`,
+        link: 'https://www.makersnests.com/'
+      },
+      {
+        name: 'Innaumation Pvt Ltd',
+        description: `Innaumation Medical Devices Private Limited is a Bangalore based medical device startup working in the area of voice restoration for throat cancer patients. 
+                        The main objective of the company is to make science affordable, affable and accessible. `,
+        link: 'https://innaumation.com/'
+      },
+      {
+        name: 'Cellf Therapeutics Pvt Ltd',
+        description: `Cellf Therapeutics Pvt Ltd is a holistic biopharmaceutical platform that creates sustainable value across the entire healthcare ecosystem and transform the way people perceive wellness and wellbeing. 
+                        Cellf is dedicated to developing high-efficiency, cost effective products to help people enjoy healthier and productive lives.`,
+        link: 'https://cellf.in/'
+      },
     ],
   },
 ]
@@ -105,11 +194,23 @@ const OrganizationCard = ({ item }) => {
               </p>
               <a
                 href={item.link}
-                onClick={(e) => e.stopPropagation()}
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-gold hover:text-navy transition-colors uppercase tracking-wide"
+                target={item.link !== '#' ? '_blank' : undefined}
+                rel={item.link !== '#' ? 'noopener noreferrer' : undefined}
+                onClick={(e) => {
+                  e.stopPropagation()
+                  if (item.link === '#') {
+                    e.preventDefault()   // stop jump/reload
+                  }
+                }}
+                className={`inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide transition-colors
+                    ${item.link === '#'
+                    ? 'text-charcoal/40 cursor-default'
+                    : 'text-gold hover:text-navy'
+                  }`}
               >
                 Visit Website <ExternalLink size={12} />
               </a>
+
             </div>
           </motion.div>
         )}
@@ -188,7 +289,7 @@ const Associations = () => {
               </div>
             </Reveal>
 
-            <div className="grid md:grid-cols-2 gap-4">
+            <div className="grid md:grid-cols-2 whitespace-pre-line gap-4">
               {group.items.map((item, i) => (
                 <Reveal key={item.name} delay={i * 0.05}>
                   <OrganizationCard item={item} />
@@ -200,9 +301,9 @@ const Associations = () => {
       </div>
 
       {/* ================= IMAGE PLACEHOLDER EXAMPLE ================= */}
-      <Reveal className="w-full h-64 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner">
+      {/* <Reveal className="w-full h-64 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner">
         <span className="text-navy/30 italic font-heading text-lg">Image placeholder</span>
-      </Reveal>
+      </Reveal> */}
 
     </div>
   )

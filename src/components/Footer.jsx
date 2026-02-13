@@ -66,22 +66,46 @@ const Footer = () => {
         </div>
 
         {/* Bottom Section */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 mt-12 pt-8 border-t border-navy/5 text-sm text-charcoal/50">
-          <div className="flex items-center gap-6 font-medium">
-            <Link to="/about" className="hover:text-gold transition-colors">
-              About Me
-            </Link>
-            <Link to="/research" className="hover:text-gold transition-colors">
-              Research
-            </Link>
-            <Link to="/contact" className="hover:text-gold transition-colors">
-              Work With Me
-            </Link>
+        <div className="mt-3 pt-3">
+
+          {/* SDG icons row */}
+          <div className="flex flex-wrap items-center gap-4 mb-3">
+            {[
+              '/sdg_goals/sdg3.png',
+              '/sdg_goals/sdg4.png',
+              '/sdg_goals/sdg8.png',
+              '/sdg_goals/sdg9.png',
+              '/sdg_goals/sdg17.png',
+            ].map((src, i) => (
+              <img
+                key={i}
+                src={src}
+                alt="SDG"
+                className="h-16 md:h-20 w-auto object-contain"
+              />
+            ))}
           </div>
-          <p>© {new Date().getFullYear()} All rights reserved.</p>
+
+          {/* text + copyright row */}
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 text-charcoal/60">
+
+            <p className="text-xs">
+              Contributing to global Sustainable Development Goals through research, innovation, and ecosystem building.
+            </p>
+
+            <p className="text-sm">
+              © {new Date().getFullYear()} All rights reserved.
+            </p>
+
+          </div>
+
         </div>
+
+
       </div>
-    </footer>
+
+
+    </footer >
   )
 }
 export default Footer
