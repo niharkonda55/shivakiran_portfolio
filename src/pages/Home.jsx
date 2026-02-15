@@ -9,10 +9,10 @@ const Home = () => {
     <div className="space-y-20">
       <section className="grid lg:grid-cols-2 gap-12 items-center">
         <div className="space-y-10">
-          <Reveal className="pill bg-gold/10 border border-gold/20 shadow-sm text-navy/80 w-fit">
+          {/* <Reveal className="pill bg-gold/10 border border-gold/20 shadow-sm text-navy/80 w-fit">
             <span className="w-2 h-2 rounded-full bg-gold" />
             Biotechnology
-          </Reveal>
+          </Reveal> */}
 
           <Reveal delay={0.05} className="space-y-6">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-heading text-navy leading-tight">
@@ -63,11 +63,16 @@ const Home = () => {
                 text: "Purpose-led, systems-informed design.",
               },
             ].map((item) => (
-              <div key={item.title} className="glass rounded-xl p-5 border-t border-white/60">
+              <div
+                key={item.title}
+                className="glass rounded-xl p-5 border-t border-white/60"
+              >
                 <p className="text-xs uppercase tracking-[0.2em] text-gold font-bold">
                   {item.title}
                 </p>
-                <p className="text-sm text-charcoal/80 mt-2 font-medium">{item.text}</p>
+                <p className="text-sm text-charcoal/80 mt-2 font-medium">
+                  {item.text}
+                </p>
               </div>
             ))}
           </Reveal>
@@ -94,12 +99,11 @@ const Home = () => {
                   alt="Dr. Shivakiran Makam"
                   className="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-700"
                 />
-
               </div>
 
               <h3 className="text-2xl font-heading text-navy leading-snug">
-                I am a Biotechnology Scientist, Innovation & Incubation
-                Leader, and Policy & Ecosystem Architect.
+                I am a Biotechnology Scientist, Innovation & Incubation Leader,
+                and Policy & Ecosystem Architect.
               </h3>
 
               <div className="fade-divider opacity-40" />
@@ -125,7 +129,10 @@ const Home = () => {
       </section>
 
       {/* Ecosystem section added at the end */}
-      <section id="ecosystem" className="scroll-mt-24 pt-10 border-t border-navy/5">
+      <section
+        id="ecosystem"
+        className="scroll-mt-24 pt-10 border-t border-navy/5"
+      >
         <Ecosystem />
       </section>
     </div>

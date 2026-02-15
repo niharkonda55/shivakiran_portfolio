@@ -1,39 +1,48 @@
-import { motion } from 'framer-motion'
-import { FlaskConical, Microscope, Shield, Leaf } from 'lucide-react'
-import Reveal from '../components/Reveal'
-import Work from './Work'
+import { motion } from "framer-motion";
+import { FlaskConical, Microscope, Shield, Leaf } from "lucide-react";
+import Reveal from "../components/Reveal";
+import Work from "./Work";
 
 const researchAreas = [
   {
-    title: 'Low-cost Technologies for Affordable Diagnostics',
-    description: 'Focused on developing low-cost, field-deployable diagnostic platforms for rapid detection of infectious and biothreat agents. Work includes paper-based detection systems, antibody-based assays, and scalable technologies designed for defence and public health applications.',
+    title: "Low-cost Technologies for Affordable Diagnostics",
+    description:
+      "Focused on developing low-cost, field-deployable diagnostic platforms for rapid detection of infectious and biothreat agents. Work includes paper-based detection systems, antibody-based assays, and scalable technologies designed for defence and public health applications.",
     icon: <Microscope size={22} />,
   },
   {
-    title: 'Design of Vaccine Molecules for Biothreat Agents',
-    description: 'Research centered on the design and validation of vaccine molecules and therapeutic antibodies against high-risk pathogens such as Bacillus anthracis and other infectious agents. Contributions include patented technologies, and translational work for defence preparedness.',
+    title: "Design of Vaccine Molecules for Biothreat Agents",
+    description:
+      "Research centered on the design and validation of vaccine molecules and therapeutic antibodies against high-risk pathogens such as Bacillus anthracis and other infectious agents. Contributions include patented technologies, and translational work for defence preparedness.",
     icon: <Shield size={22} />,
   },
   {
-    title: 'Design of Low-cost Sustainable Processes for Bioremediation',
-    description: 'Exploration of low-cost biological processes for environmental sustainability, including waste-to-energy systems, phytoremediation, and campus-scale circular solutions. Projects include biogas generation and ecological treatment models linking sustainability.',
+    title: "Design of Low-cost Sustainable Processes for Bioremediation",
+    description:
+      "Exploration of low-cost biological processes for environmental sustainability, including waste-to-energy systems, phytoremediation, and campus-scale circular solutions. Projects include biogas generation and ecological treatment models linking sustainability.",
     icon: <Leaf size={22} />,
   },
   {
-    title: 'Affordable Protein Production to Address Malnutrition',
-    description: 'Development of scalable and affordable protein solutions to address malnutrition and food security challenges. Research integrates biotechnology, process design, and social impact to enable accessible nutrition technologies.',
+    title: "Affordable Protein Production to Address Malnutrition",
+    description:
+      "Development of scalable and affordable protein solutions to address malnutrition and food security challenges. Research integrates biotechnology, process design, and social impact to enable accessible nutrition technologies.",
     icon: <FlaskConical size={22} />,
   },
-]
+];
 
 const Research = () => {
   return (
     <div className="space-y-16">
       <Reveal className="space-y-4">
-        <p className="text-sm uppercase tracking-[0.25em] text-navy/60 font-medium">Research</p>
-        <h1 className="text-3xl font-heading text-navy leading-tight">Translational biotechnology focus areas</h1>
+        <p className="text-sm uppercase tracking-[0.25em] text-navy/60 font-medium">
+          Research
+        </p>
+        <h1 className="text-3xl font-heading text-navy leading-tight">
+          Translational biotechnology focus areas
+        </h1>
         <p className="text-charcoal/80 max-w-3xl text-lg leading-relaxed">
-          Exploring the intersection of biotechnology, sustainability, and public health through innovative research and development.
+          Exploring the intersection of biotechnology, sustainability, and
+          public health through innovative research and development.
         </p>
       </Reveal>
 
@@ -45,10 +54,16 @@ const Research = () => {
             className="glass rounded-xl p-6 border-l-4 border-gold bg-ivory/50 hover:shadow-card-hover transition-all group"
           >
             <div className="flex items-center gap-3 mb-4">
-              <div className="p-3 rounded-xl bg-gold/10 text-navy group-hover:bg-gold group-hover:text-white transition-colors duration-300">{area.icon}</div>
-              <h3 className="text-xl font-semibold text-navy group-hover:text-gold transition-colors">{area.title}</h3>
+              <div className="p-3 rounded-xl bg-gold/10 text-navy group-hover:bg-gold group-hover:text-white transition-colors duration-300">
+                {area.icon}
+              </div>
+              <h3 className="text-xl font-semibold text-navy group-hover:text-gold transition-colors">
+                {area.title}
+              </h3>
             </div>
-            <p className="text-charcoal/70 leading-relaxed text-sm">{area.description}</p>
+            <p className="text-charcoal/70 leading-relaxed text-sm">
+              {area.description}
+            </p>
           </Reveal>
         ))}
       </div>
@@ -56,16 +71,25 @@ const Research = () => {
       {/* Visual Break with Placeholder */}
       {/* <Reveal className="w-full h-72 bg-ivory rounded-xl flex items-center justify-center border border-navy/5 shadow-inner my-10 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-navy/5 to-gold/5 opacity-50" />
-        <span className="text-navy/20 italic font-heading text-xl z-10">Scientific Research / Lab Image Placeholder</span>
+        <span className="text-navy/20 italic font-heading text-xl z-10">
+          Scientific Research / Lab Image Placeholder
+        </span>
+
       </Reveal> */}
+      <Reveal className="w-full h-[420px] rounded-2xl overflow-hidden border border-navy/5 shadow-inner flex items-center justify-center bg-ivory">
+        <img
+          src="/research_page.jpeg"
+          alt="photo"
+          className="w-[130%] h-full object-cover object-[50%_25%]"
+        />
+      </Reveal>
 
       {/* Work section added at the end */}
       <section id="work" className="scroll-mt-24 pt-10 border-t border-navy/5">
         <Work />
       </section>
-
     </div>
-  )
-}
+  );
+};
 
-export default Research
+export default Research;
