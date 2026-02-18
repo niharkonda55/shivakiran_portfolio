@@ -15,8 +15,8 @@ const About = () => {
           </h1>
           <div className="space-y-4 text-lg text-charcoal/80 leading-relaxed">
             <p>
-              I am a biotechnology scientist and innovation leader with extensive
-              experience in research translation, startup incubation,
+              I am a biotechnology scientist and innovation leader with
+              extensive experience in research translation, startup incubation,
               academic–industry collaboration, and ecosystem design.
             </p>
             <p>
@@ -27,9 +27,9 @@ const About = () => {
             </p>
             <p>
               I believe innovation is a responsibility, not just an outcome.
-              Inspired by Indian wisdom and systems thinking, my work is guided by
-              the idea that technology must serve life in its entirety—people,
-              communities, and nature.
+              Inspired by Indian wisdom and systems thinking, my work is guided
+              by the idea that technology must serve life in its
+              entirety—people, communities, and nature.
             </p>
           </div>
         </Reveal>
@@ -69,16 +69,26 @@ const About = () => {
 
           <div className="grid grid-cols-2 gap-4 w-full text-left">
             <div>
-              <p className="text-xs uppercase text-navy/40 tracking-wider mb-1">Core Themes</p>
-              <p className="font-semibold text-navy text-sm">Systems Thinking</p>
-              <p className="font-semibold text-navy text-sm">Purpose-led Innovation</p>
+              <p className="text-xs uppercase text-navy/40 tracking-wider mb-1">
+                Core Themes
+              </p>
+              <p className="font-semibold text-navy text-sm">
+                Systems Thinking
+              </p>
+              <p className="font-semibold text-navy text-sm">
+                Purpose-led Innovation
+              </p>
             </div>
             <div>
-              <p className="text-xs uppercase text-navy/40 tracking-wider mb-1">Collaboration</p>
+              <p className="text-xs uppercase text-navy/40 tracking-wider mb-1">
+                Collaboration
+              </p>
               <p className="font-semibold text-navy text-sm">
                 Science ↔ Society
               </p>
-              <p className="font-semibold text-navy text-sm">Institution Building</p>
+              <p className="font-semibold text-navy text-sm">
+                Institution Building
+              </p>
             </div>
           </div>
         </motion.div>
@@ -192,19 +202,12 @@ const About = () => {
 
       {/* Visual Break with Placeholder */}
       <Reveal className="w-full h-[420px] rounded-2xl overflow-hidden border border-navy/5 shadow-inner flex items-center justify-center bg-ivory">
-
         <img
           src="/about_2.jpeg"
           alt="photo"
           className="w-[130%] h-full object-cover object-[50%_25%]"
         />
-
       </Reveal>
-
-
-
-
-
 
       <div className="space-y-8">
         {/* AWARDS */}
@@ -249,7 +252,8 @@ const About = () => {
                 LinkedIn Articles
               </h3>
               <p className="text-charcoal/60 mt-2">
-                Updates on ecosystem building, policy insights, and thought leadership.
+                Updates on ecosystem building, policy insights, and thought
+                leadership.
               </p>
             </div>
             <a
@@ -260,6 +264,53 @@ const About = () => {
             >
               View Articles
             </a>
+          </div>
+        </Reveal>
+        {/* VIDEO */}
+        <Reveal className="space-y-6">
+          <div className="flex items-center gap-3">
+            <div className="p-2.5 rounded-lg bg-gold/10 text-navy">
+              <PenTool size={24} />
+            </div>
+            <h2 className="text-2xl font-heading text-navy">Featured Talk</h2>
+          </div>
+
+          <div className="glass p-6 md:p-8 rounded-2xl border border-navy/5 shadow-sm hover:shadow-card transition-all">
+            {/* VIDEO FRAME */}
+            <div className="w-full aspect-video rounded-xl overflow-hidden mb-5 bg-ivory">
+              <iframe
+                src="https://www.youtube.com/embed/1DgNyi5g9S0"
+                title="Featured talk"
+                className="w-full h-full"
+                allowFullScreen
+              />
+            </div>
+
+            {/* TEXT + BUTTON */}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 className="text-lg font-semibold text-navy">
+                  Transforming Ex-Servicemen into Businessmen | Dr. M.S.
+                  Shivakiran | TICE TV
+                </h3>
+                <p className="text-charcoal/60 mt-1 text-sm">
+                  In this captivating discussion, Dr. M.S. Shivakiran, Chief of
+                  Atal Incubation Centre SKU takes us on an inspiring journey
+                  through the heart of innovation, shedding light on the
+                  incredible work they are doing to nurture and elevate
+                  startups.
+                </p>
+              </div>
+
+              <a
+                href="https://www.youtube.com/watch?v=1DgNyi5g9S0"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-2.5 rounded bg-navy text-white text-sm font-medium hover:bg-gold transition-colors duration-300 shadow-sm"
+              >
+                Watch on YouTube
+              </a>
+            </div>
           </div>
         </Reveal>
       </div>
