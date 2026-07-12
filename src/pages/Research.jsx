@@ -76,6 +76,65 @@ const Research = () => {
         </span>
 
       </Reveal> */}
+      <Reveal className="glass rounded-2xl overflow-hidden border border-gold/20 bg-gradient-to-br from-white to-ivory shadow-card-hover">
+        <div className="grid lg:grid-cols-[1fr_280px]">
+          <div className="p-8">
+            <p className="text-sm uppercase tracking-[0.25em] text-gold font-medium mb-2">
+              Research Leadership
+            </p>
+
+            <h2 className="text-3xl font-heading text-navy leading-tight mb-5">
+              Building Stronger Research & Innovation Ecosystems
+            </h2>
+
+            <p className="text-charcoal/80 leading-relaxed mb-5">
+              Beyond laboratory research, contributing to national conversations on
+              strengthening research culture, innovation ecosystems, and institutional
+              capacity in higher education. This work highlights practical strategies
+              for enabling impactful research in emerging universities and colleges
+              across India.
+            </p>
+
+            <p className="text-charcoal/70 leading-relaxed mb-8">
+              The perspective discusses faculty development, interdisciplinary
+              collaboration, industry partnerships, research infrastructure,
+              innovation-driven education, and policy pathways that can empower
+              Tier-2 and Tier-3 institutions to become centres of excellence for
+              research and innovation.
+            </p>
+
+            <a
+              href="https://graam.org.in/strengthening-research-and-innovation-ecosystems-in-tier-2-and-tier-3-institutions-challenges-and-emerging-pathways-in-indias-higher-education/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl bg-navy px-6 py-3 text-white transition-all duration-300 hover:bg-gold hover:shadow-lg"
+            >
+              Read the Full Perspective
+              <span className="text-lg">↗</span>
+            </a>
+          </div>
+
+          <div className="bg-gradient-to-br from-gold/10 to-navy/5 flex items-center justify-center p-10">
+            <div className="text-center">
+              <div className="w-20 h-20 rounded-full bg-gold/15 flex items-center justify-center mx-auto mb-5">
+                <Microscope size={34} className="text-navy" />
+              </div>
+
+              <p className="text-xs uppercase tracking-[0.25em] text-gold font-medium mb-2">
+                Thought Leadership
+              </p>
+
+              <h3 className="font-heading text-xl text-navy mb-3">
+                Research & Innovation
+              </h3>
+
+              <p className="text-sm text-charcoal/70">
+                Strengthening research ecosystems through policy, collaboration, and innovation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </Reveal>
       <Reveal className="w-full h-[420px] rounded-2xl overflow-hidden border border-navy/5 shadow-inner flex items-center justify-center bg-ivory">
         <img
           src="/research_page.jpeg"
