@@ -87,6 +87,48 @@ const Research = () => {
               Building Stronger Research & Innovation Ecosystems
             </h2>
 
+            {/* Publication Details */}
+            <div className="border-l-2 border-gold/40 pl-5 mb-6 space-y-5">
+              <div>
+                <p className="text-xs uppercase tracking-[0.2em] text-gold font-semibold mb-2">
+                  Co-authored by
+                </p>
+
+                <p className="text-sm text-charcoal/80 leading-7">
+                  <span className="font-semibold text-navy">
+                    Dr. Inv. Shivakiran S. Makam
+                  </span>{" "}
+                  (Director – Strategy, Collaboration and Operations, Section Infin8 Foundation),{" "}
+                  <span className="font-semibold text-navy">
+                    Dr. Ananya Samajdar
+                  </span>{" "}
+                  (Deputy Director of Research), and{" "}
+                  <span className="font-semibold text-navy">
+                    Dr. Sanjeev Kenchaigol
+                  </span>{" "}
+                  (Research Fellow), GRAAM.
+                </p>
+              </div>
+
+              <div>
+                <p className="text-xs uppercase tracking-[0.2em] text-gold font-semibold mb-2">
+                  Guided &amp; Mentored by
+                </p>
+
+                <p className="text-sm text-charcoal/80 leading-7">
+                  <span className="font-semibold text-navy">
+                    Ms. Preksha Thej
+                  </span>{" "}
+                  (Program Manager) and{" "}
+                  <span className="font-semibold text-navy">
+                    Dr. Nida Faruqui
+                  </span>{" "}
+                  (Programme Lead), Office of the Principal Scientific Adviser to the
+                  Government of India.
+                </p>
+              </div>
+            </div>
+
             <p className="text-charcoal/80 leading-relaxed mb-5">
               Beyond laboratory research, contributing to national conversations on
               strengthening research culture, innovation ecosystems, and institutional
